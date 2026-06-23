@@ -1,0 +1,172 @@
+.offer {
+  background: var(--gradient-card-blue);
+  width: 100%;
+  padding: 56px var(--container-padding);
+  display: flex;
+  justify-content: center;
+}
+
+.offer__inner {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  max-width: var(--content-max);
+  width: 100%;
+}
+
+.offer__coupon {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.offer__coupon img {
+  width: 100%;
+  height: auto;
+}
+
+.offer__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+  flex: 1;
+  min-width: 0;
+}
+
+.offer__heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  text-align: right;
+  width: 100%;
+}
+
+.offer__eyebrow {
+  font-family: var(--font-display);
+  font-weight: 200;
+  font-size: 30px;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.offer__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.7;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.offer__title-highlight {
+  font-family: var(--font-display);
+  font-weight: 900;
+  color: var(--color-yellow);
+}
+
+.offer__conditions {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.offer__condition {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 18px 26px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.offer__condition span {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--color-white);
+  text-align: right;
+}
+
+.offer__condition-icon {
+  width: 24px;
+  height: 24px;
+  transform: rotate(180deg);
+  flex-shrink: 0;
+}
+
+.offer__disclaimer {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-grey-text);
+  text-align: right;
+  margin: 0;
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .offer {
+    padding: 48px var(--container-padding-tablet);
+  }
+
+  .offer__inner {
+    gap: 40px;
+  }
+
+  .offer__title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 800px) {
+  .offer__inner {
+    flex-direction: column;
+  }
+
+  .offer__content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .offer__heading-group,
+  .offer__conditions {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .offer__title,
+  .offer__eyebrow,
+  .offer__disclaimer {
+    text-align: center;
+  }
+
+  .offer__coupon {
+    width: 160px;
+  }
+}
+
+@media (max-width: 600px) {
+  .offer {
+    padding: 36px var(--container-padding-mobile);
+  }
+
+  .offer__title {
+    font-size: 26px;
+  }
+
+  .offer__condition span {
+    font-size: 15px;
+  }
+
+  .offer__disclaimer {
+    font-size: 16px;
+  }
+}

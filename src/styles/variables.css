@@ -1,0 +1,146 @@
+/* ==========================================================================
+   Design Tokens — WorldCup Landing Page (Arabic / RTL)
+   Source: Figma file O6TCNyPZXYJv4P6oEefVbC
+   ========================================================================== */
+
+:root {
+  /* Colors */
+  --color-bg: #141414;
+  --color-bg-card: #1a1a1a;
+  --color-bg-card-alt: #0f0f0f;
+  --color-border: #262626;
+  --color-white: #ffffff;
+  --color-grey-90: #e4e4e7;
+  --color-grey-60: #98989a;
+  --color-grey-50: #7e7e81;
+  --color-grey-muted: #999999;
+  --color-grey-text: #a6a6a6;
+  --color-blue: #1d79fd;
+  --color-blue-strong: #004dfa;
+  --color-yellow: #ffd11a;
+  --color-black-20: #333333;
+
+  /* Gradients */
+  --gradient-button: linear-gradient(to right, #ffffff, #d3d3d3);
+  --gradient-card-blue: linear-gradient(
+    166deg,
+    rgb(0, 77, 250) 59.656%,
+    rgba(0, 77, 250, 0.4) 17.112%,
+    rgba(0, 77, 250, 0) 68.095%
+  ), linear-gradient(90deg, #1a1a1a 0%, #1a1a1a 100%);
+  --gradient-banner: linear-gradient(
+    90deg,
+    rgb(193, 11, 249) 0%,
+    rgb(51, 93, 255) 50%,
+    rgb(10, 164, 237) 100%
+  ), linear-gradient(90deg, #1a1a1a 0%, #1a1a1a 100%);
+  --gradient-fade-left: linear-gradient(
+    180deg,
+    #141414 0.18%,
+    rgba(20, 20, 20, 0.975) 29.35%,
+    rgba(0, 77, 250, 0.54) 58.53%,
+    rgba(29, 121, 253, 0.61) 87.7%
+  );
+
+  /* Typography */
+  --font-display: "Noto Kufi Arabic", "Tahoma", sans-serif;
+  --font-body: "Noto Kufi Arabic", "Tahoma", sans-serif;
+
+  --fs-h1: 49px;
+  --fs-h2: 40px;
+  --fs-h3: 33px;
+  --fs-h4: 27px;
+  --fs-body-lg: 28px;
+  --fs-body: 20px;
+  --fs-body-sm: 19px;
+  --fs-caption: 18px;
+
+  /* Spacing scale */
+  --space-xs: 8px;
+  --space-sm: 14px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 40px;
+  --space-2xl: 60px;
+  --space-3xl: 100px;
+
+  /* Radii */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 25px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --content-max: 1920px;
+  --container-padding: 100px;
+  --container-padding-tablet: 48px;
+  --container-padding-mobile: 20px;
+}
+
+/* ==========================================================================
+   Base / Reset
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+  border-radius: 4px;
+}

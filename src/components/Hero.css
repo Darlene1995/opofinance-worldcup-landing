@@ -1,0 +1,144 @@
+.hero {
+  width: 100%;
+  padding: 64px var(--container-padding) 48px;
+}
+
+.hero__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 69px;
+}
+
+.hero__visual {
+  flex-shrink: 0;
+  width: 45%;
+  max-width: 861px;
+}
+
+.hero__visual img {
+  width: 100%;
+  height: auto;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 32px;
+  flex: 1;
+  min-width: 0;
+  max-width: 775px;
+}
+
+.hero__badges {
+  width: 100%;
+  max-width: 411px;
+}
+
+.hero__badges img {
+  width: 100%;
+  height: auto;
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--fs-h1);
+  line-height: 1.7;
+  color: var(--color-white);
+  text-align: right;
+  margin: 0;
+}
+
+.hero__description {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-body-lg);
+  line-height: 1.45;
+  color: var(--color-grey-60);
+  text-align: right;
+  margin: 0;
+}
+
+.hero__note {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-body-lg);
+  color: var(--color-white);
+  margin: 0;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1200px) {
+  .hero {
+    padding: 48px var(--container-padding-tablet) 40px;
+  }
+
+  .hero__inner {
+    gap: 40px;
+  }
+
+  .hero__title {
+    font-size: 38px;
+  }
+
+  .hero__description,
+  .hero__note {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero__inner {
+    flex-direction: column-reverse;
+  }
+
+  .hero__visual,
+  .hero__content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero__content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero__title,
+  .hero__description {
+    text-align: center;
+  }
+
+  .hero__badges {
+    margin: 0 auto;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .hero {
+    padding: 32px var(--container-padding-mobile) 32px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+    line-height: 1.5;
+  }
+
+  .hero__description,
+  .hero__note {
+    font-size: 17px;
+  }
+
+  .hero__inner {
+    gap: 28px;
+  }
+
+  .hero__content {
+    gap: 22px;
+  }
+}
